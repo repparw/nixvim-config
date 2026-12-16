@@ -3,6 +3,7 @@ name: Check Flake Build
 on:
   pull_request:
     paths:
+      - '.github/workflows/ai-review-fallback.yml'
       - 'flake.nix'
       - 'flake.lock'
       - 'config/**'
